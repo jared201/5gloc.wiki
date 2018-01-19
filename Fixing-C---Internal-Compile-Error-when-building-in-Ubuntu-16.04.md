@@ -17,4 +17,6 @@ free
 `
 thanks to the genius from bytecoin repo
 
+6. build the source with make -j 3, only maximum of 3 jobs instead of make -j which will cause out of memory error
+
 2 Seed Nodes are running now, waiting for something to happen overnight
