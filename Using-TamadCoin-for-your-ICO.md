@@ -1,0 +1,1 @@
+If you're worried about how to generate your next TAS (Token Asset Sale) or Token Asset Offering. You can "tap" to the TamadCoin's mining "vein", we can provide your own node and your own cryptocurrency symbol and start launching your own wallet or use TamadCoin Wallet
