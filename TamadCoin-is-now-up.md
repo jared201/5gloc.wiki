@@ -1,0 +1,1 @@
+After a month of development, Tamadcoin is now up https://tamadcoin.io , TMC tokens can be purchased via Coingate or over the counter. We'll be updating this Wiki for other technical matters. Stay tuned!
